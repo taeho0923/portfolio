@@ -22,10 +22,10 @@ export function Hero() {
 
         <div className={styles.actions}>
           <a href="#projects" className={styles.cta}>
-            작업 보기
+            Projects
           </a>
           <a href="#contact" className={styles.link}>
-            연락하기
+            Contact
           </a>
         </div>
 

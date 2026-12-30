@@ -512,6 +512,20 @@ export type Maintenance = {
 
 export const maintenance: Maintenance[] = [
   {
+    name: "서울디지털대학교",
+    points: ["홈페이지 유지보수"],
+    tags: ["HTML5", "CSS", "jQuery"],
+  },
+  {
+    name: "e-Book 디지털 교과서",
+    points: [
+      "디지털 교과서 유지보수",
+      "초등학교 과학 교과서 5-1, 5-2, 6-2, 6-5 단원 수정",
+      "5, 6단원 미니게임 수정",
+    ],
+    tags: ["HTML5", "CSS", "jQuery"],
+  },
+  {
     name: "메이필드",
     points: [
       "홈페이지 유지보수",
@@ -548,12 +562,12 @@ export const maintenance: Maintenance[] = [
   },
   {
     name: "배터리인사이드 (LG에너지솔루션)",
-    points: ["홈페이지 유지보수"],
+    points: ["홈페이지 유지보수", "대학내일 페이지 제작"],
     tags: ["HTML5", "CSS", "jQuery", "WordPress"],
   },
   {
     name: "SSG 블로그",
-    points: ["블로그 유지보수"],
+    points: ["홈페이지 유지보수", "검색 입력 영역 신규 제작"],
     tags: ["HTML5", "CSS", "jQuery", "WordPress"],
   },
   {
@@ -566,21 +580,11 @@ export const maintenance: Maintenance[] = [
     points: ["홈페이지 유지보수"],
     tags: ["HTML5", "CSS", "JavaScript"],
   },
-  {
-    name: "서울디지털대학교",
-    points: ["홈페이지 유지보수"],
-    tags: [], // TODO: 사용 기술 확인 후 추가
-  },
-  {
-    name: "e-Book 디지털 교과서",
-    points: ["디지털 교과서 유지보수"],
-    tags: [], // TODO: 사용 기술 확인 후 추가
-  },
 ];
 
 export const navItems = [
-  { label: "소개", href: "#about" },
-  { label: "스킬", href: "#skills" },
-  { label: "프로젝트", href: "#projects" },
-  { label: "연락처", href: "#contact" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
 ];
