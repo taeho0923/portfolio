@@ -16,6 +16,11 @@ export function ProjectCard({ project, index }: Props) {
       </div>
 
       <h3 className={styles.title}>{project.title}</h3>
+      <ul className={styles.labels} aria-label="프로젝트 유형">
+        {project.labels.map((label) => (
+          <li key={label}>{label}</li>
+        ))}
+      </ul>
       <p className={styles.summary}>{project.summary}</p>
 
       <div className={styles.foot}>

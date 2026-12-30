@@ -12,9 +12,9 @@
 .mail {
   display: inline-block;
   margin-top: $space-2;
-  font-family: $font-serif;
+  font-family: $font-display;
   font-size: clamp(1.7rem, 6vw, 3.4rem);
-  font-weight: 400;
+  font-weight: $weight-display;
   letter-spacing: -0.01em;
   text-decoration: underline;
   text-underline-offset: 6px;

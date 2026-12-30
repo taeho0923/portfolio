@@ -32,12 +32,13 @@ $radius-lg: 20px;
 $radius-full: 999px;
 
 // ---------- 타이포 ----------
-$font-sans: var(--font-geist-sans), "Apple SD Gothic Neo", "Malgun Gothic",
-  "Pretendard", system-ui, sans-serif;
-$font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
-// 에디토리얼 세리프 (헤드라인) — 한글은 시스템 명조로 폴백
-$font-serif: var(--font-serif), "Nanum Myeongjo", "AppleMyungjo", Georgia,
-  "Times New Roman", serif;
+$font-sans: "Pretendard Variable", "Pretendard", -apple-system,
+  "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+$font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular",
+  "Pretendard Variable", monospace;
+// 헤드라인 — 본문과 같은 서체를 굵게 써서 위계를 만든다
+$font-display: $font-sans;
+$weight-display: 600;
 
 // ---------- 트랜지션 ----------
 $transition-base: 0.25s cubic-bezier(0.4, 0, 0.2, 1);

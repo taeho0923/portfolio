@@ -51,9 +51,14 @@
 
 .title {
   font-size: clamp(2.2rem, 7vw, 4rem);
-  font-weight: 400;
-  line-height: 1.02;
+  font-weight: $weight-display;
+  line-height: 1.2;
   letter-spacing: -0.02em;
+}
+
+.labels {
+  @include type-labels;
+  margin-top: $space-4;
 }
 
 .summary {
@@ -194,6 +199,6 @@
 }
 
 .pagerTitle {
-  font-family: $font-serif;
+  font-family: $font-display;
   font-size: 1.15rem;
 }

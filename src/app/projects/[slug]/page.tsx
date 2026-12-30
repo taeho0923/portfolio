@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const project = getProject(slug);
   if (!project) return {};
   return {
-    title: `${project.title} · ${profile.name}`,
+    title: `${project.title} ${project.labels.join(" ")} · ${profile.name}`,
     description: project.summary,
   };
 }
@@ -47,6 +47,11 @@ export default async function ProjectPage({ params }: Params) {
               {project.role && <span>{project.role}</span>}
             </p>
             <h1 className={styles.title}>{project.title}</h1>
+            <ul className={styles.labels} aria-label="프로젝트 유형">
+              {project.labels.map((label) => (
+                <li key={label}>{label}</li>
+              ))}
+            </ul>
             <p className={styles.summary}>{project.summary}</p>
           </header>
 

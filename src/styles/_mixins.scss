@@ -78,3 +78,21 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+// 프로젝트 유형 라벨 (카드·상세 공용)
+@mixin type-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: $font-sans;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--muted);
+
+  li {
+    padding: 3px 10px;
+    background: var(--surface-2);
+    border-radius: $radius-full;
+  }
+}

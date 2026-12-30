@@ -42,7 +42,7 @@
 
 .category {
   font-size: clamp(1.4rem, 3vw, 1.9rem);
-  font-weight: 400;
+  font-weight: $weight-display;
 }
 
 .desc {

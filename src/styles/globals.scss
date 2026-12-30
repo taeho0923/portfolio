@@ -73,14 +73,14 @@ main {
   flex: 1;
 }
 
-// 헤드라인은 세리프 디스플레이
+// 헤드라인
 h1,
 h2,
 h3 {
-  font-family: $font-serif;
-  font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
+  font-family: $font-display;
+  font-weight: $weight-display;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
 }
 
 h4 {

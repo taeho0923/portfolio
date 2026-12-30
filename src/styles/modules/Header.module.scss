@@ -23,9 +23,9 @@
 }
 
 .logo {
-  font-family: $font-serif;
+  font-family: $font-display;
   font-size: 1.35rem;
-  font-weight: 400;
+  font-weight: $weight-display;
   letter-spacing: -0.01em;
 }
 

@@ -9,10 +9,11 @@
   padding: $space-5;
   border: 1px solid var(--border);
   border-radius: $radius-md;
-  transition: border-color $transition-base;
+  transition: border-color $transition-base, background-color $transition-base;
 
   &:hover {
     border-color: var(--foreground);
+    background-color: var(--surface);
 
     .title {
       text-decoration: underline;
@@ -37,8 +38,12 @@
 
 .title {
   font-size: clamp(1.25rem, 2.6vw, 1.55rem);
-  font-weight: 400;
+  font-weight: $weight-display;
   line-height: 1.2;
+}
+
+.labels {
+  @include type-labels;
 }
 
 .summary {

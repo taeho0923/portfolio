@@ -17,8 +17,8 @@ export const profile = {
 
 export const stats = [
   { value: "4+", label: "년 퍼블리싱 경력" },
-  { value: "1+", label: "년 프론트엔드 경력" },
-  { value: "10+", label: "진행 프로젝트" },
+  { value: "2+", label: "년 프론트엔드 경력" },
+  { value: "20+", label: "진행 프로젝트" },
 ];
 
 export type SkillGroup = {
@@ -63,7 +63,8 @@ export const skills: SkillGroup[] = [
 
 export type Project = {
   slug: string; // URL 경로: /projects/{slug}
-  title: string;
+  title: string; // 프로젝트(고객사)명만 — 유형은 labels에
+  labels: string[]; // 유형 라벨: 웹사이트, 리뉴얼, 이벤트 등
   summary: string; // 목록에 보이는 한 줄 요약
   tags: string[];
   year: string;
@@ -77,7 +78,8 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "daewoong-pharm",
-    title: "대웅제약 웹사이트 리뉴얼",
+    title: "대웅제약",
+    labels: ["웹사이트", "리뉴얼"],
     summary:
       "대웅제약 웹사이트를 Next.js 기반으로 전면 리뉴얼한 프로젝트. 퍼블리싱부터 프론트엔드 구현까지 전반을 담당했습니다.",
     tags: ["Next.js", "TypeScript", "SCSS"],
@@ -96,7 +98,8 @@ export const projects: Project[] = [
   },
   {
     slug: "daewoong-bio",
-    title: "대웅바이오 홈페이지 리뉴얼",
+    title: "대웅바이오",
+    labels: ["웹사이트", "리뉴얼"],
     summary:
       "대웅바이오 홈페이지를 Next.js 기반으로 리뉴얼한 프로젝트. 반응형 작업과 오픈 전 수정사항 대응을 담당했습니다.",
     tags: ["Next.js", "TypeScript", "SCSS"],
@@ -116,7 +119,8 @@ export const projects: Project[] = [
   },
   {
     slug: "crown-hotel-park-seoul",
-    title: "크라운 호텔 파크 서울 웹사이트",
+    title: "크라운 호텔 파크 서울",
+    labels: ["웹사이트"],
     summary:
       "크라운 호텔 파크 서울 웹사이트의 전체 페이지를 퍼블리싱하고, fetch로 연동된 데이터의 화면 표시 오류를 수정한 프로젝트.",
     tags: ["HTML5", "SCSS", "JavaScript", "Fetch API"],
@@ -136,7 +140,8 @@ export const projects: Project[] = [
   },
   {
     slug: "mirjin-legend",
-    title: "미르진 전설 사전예약 사이트",
+    title: "미르진 전설",
+    labels: ["사전예약"],
     summary:
       "모바일 게임 '미르진 전설'의 사전예약 사이트. 로그인·사전예약·이벤트 등 전반적인 API 통신 작업을 담당했습니다.",
     tags: ["HTML5", "SCSS", "JavaScript", "Fetch API"],
@@ -157,7 +162,8 @@ export const projects: Project[] = [
   },
   {
     slug: "gc-care",
-    title: "GC케어 모바일 앱 화면",
+    title: "GC케어",
+    labels: ["모바일 앱"],
     summary:
       "GC케어 모바일 앱 기반 화면을 HTML·SCSS·JavaScript로 퍼블리싱한 프로젝트.",
     tags: ["HTML5", "SCSS", "JavaScript"],
@@ -176,6 +182,7 @@ export const projects: Project[] = [
   {
     slug: "ktoa-spam-block",
     title: "KTOA 스팸번호차단시스템",
+    labels: ["인터랙션 페이지"],
     summary:
       "KTOA 스팸번호차단시스템 인터랙션 페이지. GSAP를 활용해 모션 인터랙션을 구현했습니다.",
     tags: ["HTML5", "SCSS", "JavaScript", "GSAP"],
@@ -195,7 +202,8 @@ export const projects: Project[] = [
   },
   {
     slug: "hanwha-campaign",
-    title: "한화그룹 캠페인 사이트",
+    title: "한화그룹",
+    labels: ["캠페인"],
     summary:
       "한화그룹 캠페인 사이트. 반응형 퍼블리싱과 이벤트 참여 API 작업을 담당했습니다.",
     tags: ["Next.js", "TypeScript", "SCSS"],
@@ -213,7 +221,8 @@ export const projects: Project[] = [
   },
   {
     slug: "dorco-renewal",
-    title: "도루코 웹사이트 리뉴얼",
+    title: "도루코",
+    labels: ["웹사이트", "리뉴얼"],
     summary:
       "도루코 웹사이트를 PC·모바일 버전으로 리뉴얼한 프로젝트. 모바일 페이지 전체 퍼블리싱과 PC 페이지 수정 작업을 담당했습니다.",
     tags: ["HTML5", "SCSS", "JavaScript"],
@@ -232,7 +241,8 @@ export const projects: Project[] = [
   },
   {
     slug: "incheon-gyeyang-industrial",
-    title: "인천 계양산업단지 웹사이트",
+    title: "인천 계양산업단지",
+    labels: ["웹사이트"],
     summary:
       "인천 계양산업단지 웹사이트를 PC·모바일로 작업한 프로젝트. 퍼블리싱과 Thymeleaf 기반 데이터 노출, 3D 화면 구조물 배치를 담당했습니다.",
     tags: ["HTML5", "SCSS", "JavaScript", "Thymeleaf", "Unity"],
@@ -251,7 +261,8 @@ export const projects: Project[] = [
   },
   {
     slug: "pitapat-renewal",
-    title: "피터패트 홈페이지 리뉴얼",
+    title: "피터패트",
+    labels: ["웹사이트", "리뉴얼"],
     summary:
       "피터패트 홈페이지를 반응형으로 리뉴얼한 프로젝트. 메인·스토리·프로젝트 페이지 작업과 이후 수정을 담당했습니다.",
     tags: ["HTML5", "SCSS", "JavaScript"],
@@ -269,7 +280,8 @@ export const projects: Project[] = [
   },
   {
     slug: "byryzn-renewal",
-    title: "바이리즌(byryzn) 리뉴얼",
+    title: "바이리즌(byryzn)",
+    labels: ["웹사이트", "리뉴얼"],
     summary:
       "한 페이지로 구성된 바이리즌 사이트 리뉴얼. 페이지 전반에 인터랙션을 구현했습니다.",
     tags: ["HTML5", "CSS", "jQuery", "GSAP"],
@@ -288,6 +300,7 @@ export const projects: Project[] = [
   {
     slug: "samsung-fire-tms",
     title: "삼성화재 TMS",
+    labels: ["시스템"],
     summary:
       "삼성화재 TMS 프로젝트. Laravel 환경에서 진행했으며, 처음으로 fetch 통신을 적용해 데이터 연동을 구현했습니다.",
     tags: ["HTML5", "CSS", "JavaScript", "Fetch API", "Laravel"],
@@ -305,7 +318,8 @@ export const projects: Project[] = [
   },
   {
     slug: "odin-launch",
-    title: "카카오게임 오딘 런칭 페이지",
+    title: "카카오게임 오딘",
+    labels: ["런칭"],
     summary:
       "카카오게임 '오딘'의 신규 직업 런칭 프로모션 페이지를 퍼블리싱했습니다.",
     tags: ["HTML5", "CSS", "JavaScript"],
@@ -322,7 +336,8 @@ export const projects: Project[] = [
   },
   {
     slug: "deochaeum-event",
-    title: "더채움 이벤트 페이지",
+    title: "더채움",
+    labels: ["이벤트"],
     summary: "더채움 이벤트 페이지를 PC·모바일 두 버전으로 퍼블리싱했습니다.",
     tags: ["HTML5", "CSS", "JavaScript"],
     year: "2023",
@@ -339,7 +354,8 @@ export const projects: Project[] = [
   },
   {
     slug: "luna-preregister",
-    title: "루나 사전예약 런칭 페이지",
+    title: "루나",
+    labels: ["사전예약", "런칭"],
     summary:
       "게임 '루나'의 사전예약 런칭 페이지. 원페이지 구성으로 작업했습니다.",
     tags: ["HTML5", "CSS", "jQuery"],
@@ -357,6 +373,7 @@ export const projects: Project[] = [
   {
     slug: "giftplay",
     title: "기프트플레이",
+    labels: ["웹사이트"],
     summary:
       "기프트플레이 사이트 구축. PC·모바일 전반의 페이지를 제작했습니다.",
     tags: ["HTML5", "CSS", "JavaScript"],
@@ -375,6 +392,7 @@ export const projects: Project[] = [
   {
     slug: "cloit",
     title: "클로잇",
+    labels: ["웹사이트"],
     summary:
       "클로잇 신규 페이지 구축. Ajax 통신으로 데이터를 연동했습니다.",
     tags: ["HTML5", "CSS", "jQuery", "Ajax"],
@@ -393,6 +411,7 @@ export const projects: Project[] = [
   {
     slug: "samgi",
     title: "삼기",
+    labels: ["웹사이트"],
     summary:
       "삼기 웹사이트 퍼블리싱. 메인을 제외한 전체 페이지를 PC·모바일로 작업했습니다.",
     tags: ["HTML5", "CSS", "jQuery"],
@@ -410,7 +429,8 @@ export const projects: Project[] = [
   },
   {
     slug: "cenovis-events",
-    title: "세노비스 이벤트 페이지",
+    title: "세노비스",
+    labels: ["이벤트"],
     summary:
       "세노비스 이벤트 페이지 3종(트리플러스·키즈·수퍼바이오틱스)을 PC·모바일로 작업했습니다.",
     tags: ["HTML5", "CSS", "JavaScript"],
@@ -427,7 +447,8 @@ export const projects: Project[] = [
   },
   {
     slug: "dk-genesis",
-    title: "DK제네시스 게임사이트",
+    title: "DK제네시스",
+    labels: ["게임", "웹사이트"],
     summary:
       "DK제네시스 게임사이트. 원페이지 스크롤 구성으로 약 2주간 작업했습니다.",
     tags: ["HTML5", "CSS", "jQuery"],
@@ -544,6 +565,16 @@ export const maintenance: Maintenance[] = [
     name: "레오버넷",
     points: ["홈페이지 유지보수"],
     tags: ["HTML5", "CSS", "JavaScript"],
+  },
+  {
+    name: "서울디지털대학교",
+    points: ["홈페이지 유지보수"],
+    tags: [], // TODO: 사용 기술 확인 후 추가
+  },
+  {
+    name: "e-Book 디지털 교과서",
+    points: ["디지털 교과서 유지보수"],
+    tags: [], // TODO: 사용 기술 확인 후 추가
   },
 ];
 

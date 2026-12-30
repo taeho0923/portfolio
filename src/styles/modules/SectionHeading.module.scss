@@ -38,7 +38,7 @@
 
 .title {
   font-size: clamp(1.9rem, 4.5vw, 3rem);
-  font-weight: 400;
+  font-weight: $weight-display;
   max-width: 22ch;
 }
 
